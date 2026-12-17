@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Kas Toko</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_recap">Rekapan</string>
+    <string name="nav_ledger">Riwayat</string>
+    <string name="nav_settings">Tim &amp; Toko</string>
+    <string name="action_add_transaction">Catat</string>
+    <string name="action_share_report">Bagikan Laporan</string>
+    <string name="empty_transactions_title">Belum ada catatan di periode ini</string>
+    <string name="empty_transactions_subtitle">Catat modal, pendapatan toko buku, fotocopy, pengetikan, pengeluaran, atau tabungan secara offline.</string>
+</resources>

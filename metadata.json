@@ -1,0 +1,6 @@
+{
+  "name": "Kas Toko",
+  "description": "Aplikasi laporan keuangan offline untuk usaha toko buku, fotocopy, dan pengetikan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
